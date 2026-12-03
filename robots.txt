@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# AdMob app-ads.txt crawler (Google AdMob help: answer 9776740)
+User-agent: Google-adstxt
+Disallow:
+
 Sitemap: https://flexkit.net/sitemap.xml
