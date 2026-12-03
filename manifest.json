@@ -1,7 +1,7 @@
 {
   "name": "Flexkit",
   "short_name": "Flexkit",
-  "description": "Small, focused apps: Swipr, Scribr, SubTrakr and Loadr.",
+  "description": "Small, focused apps: Swipr, Scribr, SubTrakr, Upscalr and Loadr.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#F4F6F4",

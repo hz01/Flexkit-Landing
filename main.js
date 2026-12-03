@@ -145,4 +145,79 @@
     });
     render();
   })();
+
+  /* ── Upscalr: drag to compare before and after ── */
+  (function () {
+    var cmp = document.getElementById('up-cmp');
+    if (!cmp) return;
+    var before = document.getElementById('up-before');
+    var after = document.getElementById('up-after');
+    var size = document.getElementById('up-size');
+    var pick = document.getElementById('up-pick');
+    var x = 50, active = false, touched = false;
+
+    function set(v) {
+      x = Math.max(0, Math.min(100, v));
+      cmp.style.setProperty('--x', x + '%');
+      cmp.setAttribute('aria-valuenow', Math.round(x));
+    }
+    function follow(e) {
+      var r = cmp.getBoundingClientRect();
+      set((e.clientX - r.left) / r.width * 100);
+    }
+    cmp.addEventListener('pointerdown', function (e) {
+      touched = true; active = true;
+      cmp.setPointerCapture(e.pointerId);
+      // A touch may be the start of a scroll: only follow it once it moves sideways.
+      if (e.pointerType !== 'touch') follow(e);
+    });
+    cmp.addEventListener('pointermove', function (e) { if (active) follow(e); });
+    cmp.addEventListener('pointerup', function () { active = false; });
+    cmp.addEventListener('pointercancel', function () { active = false; });
+    cmp.addEventListener('keydown', function (e) {
+      var step = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5 }[e.key];
+      if (e.key === 'Home') set(0);
+      else if (e.key === 'End') set(100);
+      else if (step) set(x + step);
+      else return;
+      touched = true;
+      e.preventDefault();
+    });
+
+    // Swap both images only once both have loaded, so they always match.
+    pick.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b || b.getAttribute('aria-pressed') === 'true') return;
+      pick.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+      var nb = new Image(), na = new Image(), left = 2;
+      function ready() {
+        if (--left) return;
+        before.src = nb.src; before.alt = b.dataset.beforeAlt;
+        after.src = na.src; after.alt = b.dataset.afterAlt;
+        size.textContent = b.dataset.size;
+      }
+      nb.onload = nb.onerror = na.onload = na.onerror = ready;
+      nb.src = b.dataset.beforeSrc;
+      na.src = b.dataset.afterSrc;
+    });
+
+    // Once on screen, sweep the divider so it is clear the photo can be dragged.
+    if (reduced || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      io.disconnect();
+      var t0 = null, keys = [50, 80, 22, 50], seg = 600;
+      function frame(t) {
+        if (touched) return;
+        if (t0 === null) t0 = t;
+        var i = Math.floor((t - t0) / seg);
+        if (i >= keys.length - 1) { set(50); return; }
+        var k = ((t - t0) % seg) / seg, ease = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        set(keys[i] + (keys[i + 1] - keys[i]) * ease);
+        requestAnimationFrame(frame);
+      }
+      setTimeout(function () { requestAnimationFrame(frame); }, 400);
+    }, { threshold: 0.6 });
+    io.observe(cmp);
+  })();
 })();

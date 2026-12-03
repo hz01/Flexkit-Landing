@@ -29,10 +29,12 @@ import datetime, subprocess
 
 PAGES = {
     "index.html": ["og-image.png", "img/swipr-512.png", "img/scribr-512.png",
-                   "img/subtrakr-512.png", "img/loadr-512.png", "img/loadr-light.webp"],
+                   "img/subtrakr-512.png", "img/upscalr-512.png", "img/loadr-512.png",
+                   "img/loadr-light.webp"],
     "swipr/index.html": ["img/swipr-512.png", "img/og-swipr.png"],
     "scribr/index.html": ["img/scribr-512.png", "img/og-scribr.png"],
     "subtrakr/index.html": ["img/subtrakr-512.png", "img/og-subtrakr.png"],
+    "upscalr/index.html": ["img/upscalr-512.png", "img/og-upscalr.png"],
 }
 
 def changed(path):

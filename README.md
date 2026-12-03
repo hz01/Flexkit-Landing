@@ -1,6 +1,6 @@
 # flexkit.net
 
-The Flexkit website: a static page for Swipr, Scribr, SubTrakr and Loadr.
+The Flexkit website: a static page for Swipr, Scribr, SubTrakr, Upscalr and Loadr.
 
 Plain HTML, CSS and a little JavaScript. No build step, no dependencies, no third-party requests.
 Served by GitHub Pages from the repository root (`CNAME` sets the domain to `flexkit.net`).

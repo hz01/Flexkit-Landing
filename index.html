@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Flexkit – Small Apps That Do One Job Well</title>
-<meta name="description" content="Flexkit makes focused apps: Swipr cleans your photo gallery, Scribr transcribes speech offline, SubTrakr tracks subscriptions and Loadr downloads big files fast.">
+<meta name="description" content="Flexkit makes focused apps: Swipr cleans your photo gallery, Scribr transcribes speech offline, SubTrakr tracks subscriptions, Upscalr sharpens photos and Loadr downloads big files fast.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Flexkit">
 <meta name="color-scheme" content="light dark">
@@ -16,15 +16,15 @@
 <meta property="og:url" content="https://flexkit.net/">
 <meta property="og:site_name" content="Flexkit">
 <meta property="og:title" content="Flexkit – Small Apps That Do One Job Well">
-<meta property="og:description" content="Swipr, Scribr, SubTrakr and Loadr: small, focused apps for your phone and your desktop.">
+<meta property="og:description" content="Swipr, Scribr, SubTrakr, Upscalr and Loadr: small, focused apps for your phone and your desktop.">
 <meta property="og:image" content="https://flexkit.net/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Flexkit: Swipr, Scribr, SubTrakr and Loadr">
+<meta property="og:image:alt" content="Flexkit: Swipr, Scribr, SubTrakr, Upscalr and Loadr">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Flexkit – Small Apps That Do One Job Well">
-<meta name="twitter:description" content="Swipr, Scribr, SubTrakr and Loadr: small, focused apps for your phone and your desktop.">
+<meta name="twitter:description" content="Swipr, Scribr, SubTrakr, Upscalr and Loadr: small, focused apps for your phone and your desktop.">
 <meta name="twitter:image" content="https://flexkit.net/og-image.png">
 
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -34,7 +34,7 @@
 <link rel="manifest" href="/manifest.json">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=87e325619d">
+<link rel="stylesheet" href="/style.css?v=f6f1e88a70">
 
 <script type="application/ld+json">
 {
@@ -90,6 +90,12 @@
     {
      "@type": "ListItem",
      "position": 4,
+     "name": "Upscalr",
+     "url": "https://flexkit.net/upscalr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
      "name": "Loadr",
      "url": "https://loadr.flexkit.net/"
     }
@@ -126,6 +132,7 @@
       <a href="/swipr/">Swipr</a>
       <a href="/scribr/">Scribr</a>
       <a href="/subtrakr/">SubTrakr</a>
+      <a href="/upscalr/">Upscalr</a>
       <a href="#loadr">Loadr</a>
       <a class="nav-contact" href="#contact">Contact</a>
     </nav>
@@ -169,6 +176,14 @@
         </a>
       </li>
       <li>
+        <a class="tile" href="#upscalr" style="--p:var(--c-upscalr)">
+          <img class="icon" src="/img/upscalr.webp?v=5f5a32c515" alt="Upscalr app icon" width="72" height="72">
+          <span class="tile-name">Upscalr</span>
+          <span class="tile-job">Make blurry photos sharp</span>
+          <span class="tile-os">Android · iOS</span>
+        </a>
+      </li>
+      <li class="full">
         <a class="tile" href="#loadr" style="--p:var(--c-loadr)">
           <img class="icon bare" src="/img/loadr.webp?v=25eeabaf93" alt="Loadr app icon" width="72" height="72">
           <span class="tile-name">Loadr</span>
@@ -288,6 +303,44 @@
   </div>
 </section>
 
+<!-- ───────────── Upscalr ───────────── -->
+<section class="product flip" id="upscalr" style="--p:var(--c-upscalr)">
+  <div class="wrap product-in">
+    <div class="p-text">
+      <p class="p-head"><img class="icon" src="/img/upscalr.webp?v=5f5a32c515" alt="Upscalr app icon" width="44" height="44" loading="lazy"><span><strong>Upscalr</strong><small>AI photo enhancer · Android and iOS</small></span></p>
+      <h2>Make blurry photos sharp, on your phone.</h2>
+      <p class="p-lead">Upscalr enlarges photos up to 4×, removes blur and noise and brings back detail you thought was lost. The AI runs on the phone itself, so your photos are never uploaded.</p>
+      <ul class="facts">
+        <li><strong>Restores faces.</strong> Old, soft or low-resolution faces get natural detail back.</li>
+        <li><strong>More than sharpening.</strong> Add colour to black-and-white photos, remove the background or fix the lighting.</li>
+        <li><strong>Up to 30 photos at once,</strong> saved as high-quality JPEG or lossless PNG.</li>
+      </ul>
+      <div class="ctas">
+        <span class="soon">Coming soon to the App Store and Google Play.</span>
+      </div>
+      <p class="p-foot"><a href="/upscalr/">All Upscalr features and questions</a> · <a href="https://upscalr-privacy.flexkit.net" rel="noopener">Privacy policy</a></p>
+    </div>
+
+    <figure class="demo">
+      <div class="phone upscalr-demo" id="upscalr-demo">
+        <div class="ph-bar"><span id="up-size">120 × 150 → 480 × 600</span><span class="ph-pill">4× · On device</span></div>
+        <div class="cmp" id="up-cmp" role="slider" tabindex="0" aria-label="Divider between before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <img class="cmp-after" id="up-after" src="/img/upscalr-cat-after.webp?v=e66d00e040" alt="A cat's face after Upscalr, with sharp eyes and fur" width="560" height="700" loading="lazy" decoding="async">
+          <img class="cmp-before" id="up-before" src="/img/upscalr-cat-before.webp?v=f7721cd0df" alt="The same cat photo before, small and blurry" width="120" height="150" loading="lazy" decoding="async">
+          <span class="cmp-tag b">Before</span><span class="cmp-tag a">After</span>
+          <span class="cmp-line" aria-hidden="true"><span class="cmp-knob"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></span></span>
+        </div>
+        <div class="seg" id="up-pick" role="group" aria-label="Sample photo">
+          <button type="button" aria-pressed="true" data-size="120 × 150 → 480 × 600" data-before-src="/img/upscalr-cat-before.webp?v=f7721cd0df" data-after-src="/img/upscalr-cat-after.webp?v=e66d00e040" data-before-alt="The same cat photo before, small and blurry" data-after-alt="A cat's face after Upscalr, with sharp eyes and fur">Cat</button>
+          <button type="button" aria-pressed="false" data-size="160 × 200 → 640 × 800" data-before-src="/img/upscalr-coffee-before.webp?v=01f2e8ad9f" data-after-src="/img/upscalr-coffee-after.webp?v=2c793d3535" data-before-alt="The same coffee photo before, small and blurry" data-after-alt="An espresso cup after Upscalr, with clean edges and a sharp spoon">Coffee</button>
+          <button type="button" aria-pressed="false" data-size="180 × 225 → 720 × 900" data-before-src="/img/upscalr-art-before.webp?v=05fc7b2a5e" data-after-src="/img/upscalr-art-after.webp?v=258254a38b" data-before-alt="The same drawing before, small and blurry" data-after-alt="A drawing of a moon over hills after Upscalr, with crisp lines">Drawing</button>
+        </div>
+      </div>
+      <figcaption>Try it: drag across the photo. Real 4× results from Upscalr's models.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <!-- ───────────── Loadr ───────────── -->
 <section class="product wide" id="loadr" style="--p:var(--c-loadr)">
   <div class="wrap product-in">
@@ -327,7 +380,7 @@
       </div>
       <div>
         <h3>Your data stays put</h3>
-        <p>Scribr transcribes on the phone. Loadr collects nothing at all. Swipr keeps every deleted photo in a trash until you empty it.</p>
+        <p>Scribr transcribes and Upscalr enhances photos on the phone. Loadr collects nothing at all. Swipr keeps every deleted photo in a trash until you empty it.</p>
       </div>
       <div>
         <h3>Made for the device</h3>
@@ -364,6 +417,7 @@
       <a href="/swipr/">Swipr</a>
       <a href="/scribr/">Scribr</a>
       <a href="/subtrakr/">SubTrakr</a>
+      <a href="/upscalr/">Upscalr</a>
       <a href="https://loadr.flexkit.net/" rel="noopener">Loadr</a>
     </nav>
     <nav aria-label="Privacy policies">
@@ -371,6 +425,7 @@
       <a href="https://swipr-privacy.flexkit.net" rel="noopener">Swipr</a>
       <a href="https://scribr-privacy.flexkit.net" rel="noopener">Scribr</a>
       <a href="https://subtrakr-privacy.flexkit.net" rel="noopener">SubTrakr</a>
+      <a href="https://upscalr-privacy.flexkit.net" rel="noopener">Upscalr</a>
       <a href="https://loadr.flexkit.net/privacy/" rel="noopener">Loadr</a>
     </nav>
     <nav aria-label="Company">
@@ -379,9 +434,9 @@
       <a href="https://loadr.flexkit.net/support/" rel="noopener">Loadr support</a>
     </nav>
   </div>
-  <div class="wrap"><div class="foot-base"><span>© 2026 Flexkit</span><span>Swipr, Scribr, SubTrakr and Loadr are products of Flexkit.</span></div></div>
+  <div class="wrap"><div class="foot-base"><span>© 2026 Flexkit</span><span>Swipr, Scribr, SubTrakr, Upscalr and Loadr are products of Flexkit.</span></div></div>
 </footer>
 
-<script src="/main.js?v=d29fdc5a27" defer></script>
+<script src="/main.js?v=42e3b52254" defer></script>
 </body>
 </html>
