@@ -92,7 +92,7 @@
      "name": "Does Swipr delete my photos straight away?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Swiping only moves a photo into the Swipr Trash. Nothing is removed from your phone until you empty the trash or delete selected items from it, and your phone may ask you to confirm."
+      "text": "No. Swiping only moves a photo into the Swipr Trash. Nothing is removed from your gallery until you confirm removal from Trash. On iOS and Android 11+, your device asks for confirmation and moves removed items to System Trash / Recently Deleted. On Android 10 and older, removal is immediate and permanent once confirmed."
      }
     },
     {
@@ -100,15 +100,15 @@
      "name": "Does Swipr upload my photos?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Swipr works on the photos and videos stored on your phone. Your media is not uploaded, and you can clean your gallery offline."
+      "text": "No. Swipr works on the photos and videos on your phone. Your media is not uploaded, and you can clean your gallery offline."
      }
     },
     {
      "@type": "Question",
-     "name": "Will it delete my Google Photos or iCloud backup?",
+     "name": "What happens with iCloud Photos or cloud backups?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Swipr only removes the copy on your device. Photos that exist only in the cloud are skipped and left alone."
+      "text": "If iCloud Photos is enabled on iPhone, removing a synced photo moves it to Apple Photos' Recently Deleted and removes it across your synced Apple devices (typically recoverable for 30 days). On Android, removing a local file may affect synced cloud backups depending on your backup app settings. Blurry and clutter scans analyze locally available items only."
      }
     },
     {
@@ -200,9 +200,9 @@
   <div class="wrap faq-in">
     <h2>Questions about Swipr</h2>
     <div class="faq-list">
-      <details><summary>Does Swipr delete my photos straight away?</summary><p>No. Swiping only moves a photo into the Swipr Trash. Nothing is removed from your phone until you empty the trash or delete selected items from it, and your phone may ask you to confirm.</p></details>
-      <details><summary>Does Swipr upload my photos?</summary><p>No. Swipr works on the photos and videos stored on your phone. Your media is not uploaded, and you can clean your gallery offline.</p></details>
-      <details><summary>Will it delete my Google Photos or iCloud backup?</summary><p>No. Swipr only removes the copy on your device. Photos that exist only in the cloud are skipped and left alone.</p></details>
+      <details><summary>Does Swipr delete my photos straight away?</summary><p>No. Swiping only moves a photo into the Swipr Trash. Nothing is removed from your gallery until you confirm removal from Trash. On iOS and Android 11+, your device asks for confirmation and moves removed items to System Trash / Recently Deleted. On Android 10 and older, removal is immediate and permanent once confirmed.</p></details>
+      <details><summary>Does Swipr upload my photos?</summary><p>No. Swipr works on the photos and videos on your phone. Your media is not uploaded, and you can clean your gallery offline.</p></details>
+      <details><summary>What happens with iCloud Photos or cloud backups?</summary><p>If iCloud Photos is enabled on iPhone, removing a synced photo moves it to Apple Photos' Recently Deleted and removes it across your synced Apple devices (typically recoverable for 30 days). On Android, removing a local file may affect synced cloud backups depending on your backup app settings. Blurry and clutter scans analyze locally available items only.</p></details>
       <details><summary>Is Swipr free?</summary><p>Yes. Swipr is free to use and shows ads. A single one-time purchase removes the ads for good. There is no subscription.</p></details>
       <details><summary>Which phones does Swipr work on?</summary><p>Swipr is available for Android phones on Google Play and for iPhone on the App Store.</p></details>
     </div>
@@ -250,6 +250,7 @@
     </nav>
     <nav aria-label="Company">
       <h4>Flexkit</h4>
+      <a href="/legal/">Legal notice &amp; terms</a>
       <a href="mailto:teamflexkit@gmail.com">Contact</a>
       <a href="https://loadr.flexkit.net/support/" rel="noopener">Loadr support</a>
     </nav>

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://flexkit.net/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://flexkit.net/og-image.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/swipr-512.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/scribr-512.png</image:loc></image:image>
@@ -14,26 +14,30 @@
   </url>
   <url>
     <loc>https://flexkit.net/swipr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://flexkit.net/img/swipr-512.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/og-swipr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://flexkit.net/scribr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://flexkit.net/img/scribr-512.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/og-scribr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://flexkit.net/subtrakr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://flexkit.net/img/subtrakr-512.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/og-subtrakr.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://flexkit.net/upscalr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://flexkit.net/img/upscalr-512.png</image:loc></image:image>
     <image:image><image:loc>https://flexkit.net/img/og-upscalr.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://flexkit.net/legal/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>
