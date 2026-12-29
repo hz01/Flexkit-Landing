@@ -35,6 +35,7 @@ PAGES = {
     "scribr/index.html": ["img/scribr-512.png", "img/og-scribr.png"],
     "subtrakr/index.html": ["img/subtrakr-512.png", "img/og-subtrakr.png"],
     "upscalr/index.html": ["img/upscalr-512.png", "img/og-upscalr.png"],
+    "legal/index.html": [],
 }
 
 def changed(path):
